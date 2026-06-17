@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mitti & Co. | Farmer-Direct Ghee & Mustard Oil</title>
+    <meta name="description" content="Pure, traditional Bilona cow ghee and cold-pressed mustard oil, sourced directly from farmers. Fully lab-certified with 42% oil recovery yield and FSSAI approval.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Razorpay Real Checkout SDK -->
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+<body>
+    <!-- Ambient particle background -->
+    <div class="ambient-glow"></div>
+    <div class="oil-droplets" id="oil-droplets"></div>
+
+    <!-- Main Grid Layout -->
+    <div class="app-container">
+        
+        <!-- SIDEBAR INDEX NAVIGATION (Shopify Editions Vibe) -->
+        <aside class="sidebar">
+            <div class="brand-header">
+                <div class="brand-logo">
+                    <span class="logo-leaf"></span>
+                    <span class="logo-text">mitti <span class="logo-sub">& co.</span></span>
+                </div>
+                <p class="brand-tagline">direct from farmer</p>
+            </div>
+
+            <nav class="chapter-nav">
+                <ul>
+                    <li class="nav-item active" data-target="origin"><span class="chapter-num">01</span> Origin Story</li>
+                    <li class="nav-item" data-target="farmers"><span class="chapter-num">02</span> The Farmers</li>
+                    <li class="nav-item" data-target="ghee"><span class="chapter-num">03</span> Churned Ghee</li>
+                    <li class="nav-item" data-target="mustard"><span class="chapter-num">04</span> Pressed Oil</li>
+                    <li class="nav-item" data-target="purity"><span class="chapter-num">05</span> Purity Lab</li>
+                    <li class="nav-item" data-target="shop"><span class="chapter-num">06</span> Order Direct</li>
+                </ul>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="fssai-badge">
+                    <span class="badge-icon">✓</span>
+                    <div>
+                        <p class="badge-title">FSSAI Approved</p>
+                        <p class="badge-desc">Lic. No. 10826002000341</p>
+                    </div>
+                </div>
+                <div class="sidebar-trust-row">
+                    <span>🔒 Secure Pay</span>
+                    <span class="dot-separator">•</span>
+                    <span>Free Shipping</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- MAIN SCROLL CONTENT (Scroll Snapped Sections) -->
+        <main class="main-content" id="main-scroll">
+            
+            <!-- SECTION 1: HERO / ORIGIN STORY -->
+            <section id="origin" class="content-section active-section">
+                <div class="section-overlay"></div>
+                <div class="section-container hero-layout">
+                    <div class="hero-text">
+                        <span class="tagline-glow">THE SOIL RENAISSANCE</span>
+                        <h1 class="hero-title">Pure Liquid Gold <br><span class="accent-title">Direct from Indian Soil</span></h1>
+                        <p class="hero-description">
+                            We bypass the industrial middleman to deliver traditional, raw food oils and fats. Handcrafted by local farmers using wood-press (Ghani) and wooden-churn (Bilona) methods. Every batch carries its own soil signature.
+                        </p>
+                        <div class="cta-row">
+                            <button class="btn btn-primary scroll-to-btn" data-target="shop">Shop the Harvest</button>
+                            <button class="btn btn-secondary scroll-to-btn" data-target="purity">Verify Purity Reports</button>
+                        </div>
+                    </div>
+                    <div class="hero-image-wrapper">
+                        <img src="images/farmers_portrait.png" alt="Mitti & Co. Farmers" class="hero-hero-img">
+                        <div class="hero-metric-card">
+                            <span class="metric-num">100%</span>
+                            <span class="metric-label">Farmer Owned Supply</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 2: THE FARMERS SHOWCASE -->
+            <section id="farmers" class="content-section">
+                <div class="section-container">
+                    <header class="section-header">
+                        <span class="section-num">02</span>
+                        <h2 class="section-title">Rooted in Hard Work</h2>
+                        <p class="section-subtitle">Meet the families tending the fields, harvesting seed, and churning purity.</p>
+                    </header>
+
+                    <div class="farmers-grid">
+                        <div class="farmer-card">
+                            <div class="farmer-img-container">
+                                <div class="farmer-avatar bg-amber">RS</div>
+                            </div>
+                            <div class="farmer-info">
+                                <span class="farmer-region">Bharatpur, Rajasthan</span>
+                                <h3 class="farmer-name">Ram Singh</h3>
+                                <p class="farmer-crop">Mustard Cultivation & Cold Pressing</p>
+                                <p class="farmer-bio">Ram grows organic black mustard. His family presses the seeds under 35°C to preserve the high pungency (allyl isothiocyanate) and natural nutrients.</p>
+                            </div>
+                        </div>
+
+                        <div class="farmer-card">
+                            <div class="farmer-img-container">
+                                <div class="farmer-avatar bg-gold">SD</div>
+                            </div>
+                            <div class="farmer-info">
+                                <span class="farmer-region">Mahendragarh, Haryana</span>
+                                <h3 class="farmer-name">Sunita Devi</h3>
+                                <p class="farmer-crop">A2 Cow Ghee (Traditional Bilona)</p>
+                                <p class="farmer-bio">Sunita raises free-grazing Badri cows. She ferments the A2 milk into curd and hand-churns it using a wooden bilona during Brahma Muhurta (dawn).</p>
+                            </div>
+                        </div>
+
+                        <div class="farmer-card">
+                            <div class="farmer-info">
+                                <span class="farmer-region">Morena, Madhya Pradesh</span>
+                                <h3 class="farmer-name">Ramesh Patil</h3>
+                                <p class="farmer-crop">Yellow Mustard Specialist</p>
+                                <p class="farmer-bio">Ramesh yields premium yellow mustard seeds, giving a milder, sweetish pungency. He is committed to zero chemical fertilizer farming.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 3: ORGANIC A2 BILONA GHEE -->
+            <section id="ghee" class="content-section">
+                <div class="section-container product-detail-layout">
+                    <div class="product-visual">
+                        <img src="images/ghee_jar.png" alt="Mitti & Co. A2 Cow Ghee" class="product-featured-img">
+                        <div class="badge-overlay">
+                            <span>Wooden Bilona Churned</span>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <span class="product-cat">03 // CHURNED FATS</span>
+                        <h2 class="product-title">Traditional A2 Cow Ghee</h2>
+                        <div class="trust-pill-row">
+                            <span class="trust-pill"><span class="pill-dot"></span> Bilona Churned</span>
+                            <span class="trust-pill"><span class="pill-dot"></span> Grass-Fed Cows</span>
+                            <span class="trust-pill"><span class="pill-dot"></span> FSSAI Certified</span>
+                        </div>
+                        <p class="product-desc">
+                            Crafted from the nutrient-rich milk of indigenous cows. Unlike commercial ghee made by heating cream, our ghee follows the ancient Vedic process: Milk ➔ Curd ➔ Churned with wooden bilona ➔ Butter melted over a slow fire. This gives it a signature rich granular texture and buttery aroma.
+                        </p>
+                        
+                        <div class="product-buy-card">
+                            <div class="config-selector">
+                                <span class="selector-label">Select Package Size:</span>
+                                <div class="selector-options">
+                                    <button class="size-opt active" data-size="500g" data-price="950" data-weight="500g">500g Jar</button>
+                                    <button class="size-opt" data-size="1kg" data-price="1800" data-weight="1Kg">1Kg Jar</button>
+                                </div>
+                            </div>
+                            
+                            <div class="price-action-row">
+                                <div class="price-display">
+                                    <span class="currency">₹</span><span class="price-val" id="ghee-price">950</span>
+                                </div>
+                                <button class="btn btn-primary add-to-cart-btn" data-id="ghee" data-name="A2 Cow Ghee" data-base-price="950">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 4: COLD-PRESSED MUSTARD OIL -->
+            <section id="mustard" class="content-section">
+                <div class="section-container product-detail-layout reverse">
+                    <div class="product-content">
+                        <span class="product-cat">04 // COLD PRESSED OILS</span>
+                        <h2 class="product-title">Wood-Pressed Mustard Oil</h2>
+                        <div class="trust-pill-row">
+                            <span class="trust-pill"><span class="pill-dot"></span> Kachi Ghani</span>
+                            <span class="trust-pill"><span class="pill-dot"></span> 42% Recovery yield</span>
+                            <span class="trust-pill"><span class="pill-dot"></span> Zero Chemicals</span>
+                        </div>
+                        <p class="product-desc">
+                            Slow wood-pressed (Kachi Ghani) extraction from selected bold Rajasthan mustard seeds. We maintain a slow, heat-free press to extract oil with a certified <strong class="highlight-text">42% natural oil recovery yield</strong> in lab tests. Rich in monounsaturated fats, natural vitamin E, and high pungency that brings authenticity to Indian cooking.
+                        </p>
+
+                        <div class="yield-meter">
+                            <div class="yield-header">
+                                <span>Lab Purity Yield Indicator:</span>
+                                <strong class="highlight-text">42% (Premium Grade)</strong>
+                            </div>
+                            <div class="yield-progress-bg">
+                                <div class="yield-progress-fill" style="width: 84%"></div>
+                            </div>
+                            <span class="yield-note">Standard oils recover ~30-35% using high heat solvents. Mitti & Co. wood-pressing retains pure 42% recovery without solvents.</span>
+                        </div>
+
+                        <div class="product-buy-card">
+                            <div class="config-selector">
+                                <span class="selector-label">Select Package Size:</span>
+                                <div class="selector-options">
+                                    <button class="size-opt active" data-size="500ml" data-price="180" data-weight="500mL">500mL Bottle</button>
+                                    <button class="size-opt" data-size="1l" data-price="320" data-weight="1L">1L Bottle</button>
+                                </div>
+                            </div>
+                            
+                            <div class="price-action-row">
+                                <div class="price-display">
+                                    <span class="currency">₹</span><span class="price-val" id="mustard-price">180</span>
+                                </div>
+                                <button class="btn btn-primary add-to-cart-btn" data-id="mustard" data-name="Cold-Pressed Mustard Oil" data-base-price="180">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-visual">
+                        <img src="images/mustard_oil.png" alt="Mitti & Co. Mustard Oil" class="product-featured-img">
+                        <div class="badge-overlay">
+                            <span>42% Lab Tested Yield</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 5: INTERACTIVE PURITY LAB & BATCH TRACKER -->
+            <section id="purity" class="content-section">
+                <div class="section-container">
+                    <header class="section-header">
+                        <span class="section-num">05</span>
+                        <h2 class="section-title">The Purity Standard</h2>
+                        <p class="section-subtitle">Transparency you can see. Choose a batch to see the actual laboratory report and farm details.</p>
+                    </header>
+
+                    <div class="lab-tracker-layout">
+                        <div class="batch-selector-panel">
+                            <h3>Select Active Batch:</h3>
+                            <div class="batch-list">
+                                <div class="batch-card active" data-batch="B-GHEE26">
+                                    <span class="batch-id">Batch: B-GHEE26</span>
+                                    <span class="batch-product">A2 Cow Ghee</span>
+                                    <span class="batch-farmer">Farmer: Sunita Devi</span>
+                                </div>
+                                <div class="batch-card" data-batch="B-MUST42">
+                                    <span class="batch-id">Batch: B-MUST42</span>
+                                    <span class="batch-product">Mustard Oil</span>
+                                    <span class="batch-farmer">Farmer: Ram Singh</span>
+                                </div>
+                                <div class="batch-card" data-batch="B-MUSTYL">
+                                    <span class="batch-id">Batch: B-MUSTYL</span>
+                                    <span class="batch-product">Mustard Oil (Yellow)</span>
+                                    <span class="batch-farmer">Farmer: Ramesh Patil</span>
+                                </div>
+                            </div>
+                            <div class="custom-batch-search">
+                                <label for="batch-search-input">Search Another Batch Code:</label>
+                                <div class="search-input-row">
+                                    <input type="text" id="batch-search-input" placeholder="e.g. B-GHEE109">
+                                    <button class="btn btn-secondary" id="batch-search-btn">Verify</button>
+                                </div>
+                                <span class="search-error" id="search-error"></span>
+                            </div>
+                        </div>
+
+                        <div class="certificate-display">
+                            <div class="certificate-card" id="cert-details">
+                                <div class="cert-header">
+                                    <div class="cert-logo">Mitti & Co. Lab Report</div>
+                                    <div class="cert-status-badge">FSSAI COMPLIANT</div>
+                                </div>
+                                <div class="cert-body">
+                                    <table class="cert-table">
+                                        <tr>
+                                            <th>Parameters</th>
+                                            <th>Observed Value</th>
+                                            <th>FSSAI Standard</th>
+                                        </tr>
+                                        <tbody id="cert-table-body">
+                                            <!-- Dynamically injected values -->
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <div class="cert-footer">
+                                    <div class="cert-meta">
+                                        <p><strong>Harvest Region:</strong> <span id="cert-region">Mahendragarh, Haryana</span></p>
+                                        <p><strong>Farmer Partner:</strong> <span id="cert-farmer">Sunita Devi</span></p>
+                                    </div>
+                                    <div class="cert-qr">
+                                        <div class="qr-mock">QR</div>
+                                        <span>Scan for PDF</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 6: SHOP / HARVEST ORDER -->
+            <section id="shop" class="content-section">
+                <div class="section-container">
+                    <header class="section-header">
+                        <span class="section-num">06</span>
+                        <h2 class="section-title">Harvest Order</h2>
+                        <p class="section-subtitle">Choose organic purity for your family. Packed at source, shipped directly.</p>
+                    </header>
+
+                    <div class="shop-grid">
+                        <div class="shop-card">
+                            <img src="images/ghee_jar.png" alt="A2 Cow Ghee" class="shop-card-img">
+                            <div class="shop-card-info">
+                                <div class="badge-fssai-pill">FSSAI Verified</div>
+                                <h3>A2 Cow Ghee (Bilona Churned)</h3>
+                                <p class="shop-card-desc">Made from indigenous cow milk using wooden bilona churning.</p>
+                                <div class="shop-card-action">
+                                    <select class="shop-size-select" data-id="ghee">
+                                        <option value="500g" data-price="950">500g - ₹950</option>
+                                        <option value="1kg" data-price="1800">1Kg - ₹1800</option>
+                                    </select>
+                                    <button class="btn btn-primary add-to-cart-btn-select" data-id="ghee" data-name="A2 Cow Ghee">Add</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="shop-card">
+                            <img src="images/mustard_oil.png" alt="Mustard Oil" class="shop-card-img">
+                            <div class="shop-card-info">
+                                <div class="badge-fssai-pill">42% Oil Recovery Certified</div>
+                                <h3>Cold-Pressed Mustard Oil (Kachi Ghani)</h3>
+                                <p class="shop-card-desc">Slow wood-pressed from bold mustard seeds with rich natural pungency.</p>
+                                <div class="shop-card-action">
+                                    <select class="shop-size-select" data-id="mustard">
+                                        <option value="500ml" data-price="180">500mL - ₹180</option>
+                                        <option value="1l" data-price="320">1L - ₹320</option>
+                                    </select>
+                                    <button class="btn btn-primary add-to-cart-btn-select" data-id="mustard" data-name="Cold-Pressed Mustard Oil">Add</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Trust Footer banner -->
+                    <div class="trust-banner">
+                        <div class="trust-item">
+                            <span class="trust-icon">🌾</span>
+                            <h4>Direct From Farmer</h4>
+                            <p>80% of revenue goes directly back to the cultivator's household.</p>
+                        </div>
+                        <div class="trust-item">
+                            <span class="trust-icon">🛡️</span>
+                            <h4>FSSAI Standard</h4>
+                            <p>Regularly tested at government certified third-party laboratories.</p>
+                        </div>
+                        <div class="trust-item">
+                            <span class="trust-icon">🔬</span>
+                            <h4>42% Yield Guarantee</h4>
+                            <p>Mustard seeds cold-pressed slowly to achieve top-tier yield value.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- CART SIDE TRIGGER FLOATER -->
+        <button class="cart-floater" id="cart-float-btn">
+            <span class="cart-icon">🛒</span>
+            <span class="cart-count" id="cart-count-badge">0</span>
+        </button>
+
+        <!-- SLIDE OUT CART DRAWER (Glassmorphism Single Pane) -->
+        <div class="cart-backdrop" id="cart-overlay"></div>
+        <div class="cart-drawer" id="cart-drawer">
+            <div class="drawer-header">
+                <h2>Your Fresh Harvest</h2>
+                <button class="close-drawer-btn" id="close-cart-btn">&times;</button>
+            </div>
+
+            <!-- Cart list -->
+            <div class="drawer-body">
+                <div class="cart-items-container" id="cart-items-list">
+                    <!-- Dynamic Cart Items Injected Here -->
+                    <div class="empty-cart-msg">Your harvest cart is empty. Scroll to view our organic oils and ghee.</div>
+                </div>
+
+                <!-- Shipping and Checkout Section (Collapsible single pane) -->
+                <div class="checkout-section hidden" id="checkout-panel">
+                    <div class="checkout-divider"></div>
+                    <h3>Direct Checkout Details</h3>
+                    <form id="checkout-form">
+                        <div class="form-group">
+                            <label for="cust-name">Full Name *</label>
+                            <input type="text" id="cust-name" required placeholder="Enter your full name">
+                        </div>
+                        <div class="form-group">
+                            <label for="cust-phone">WhatsApp Number * (For updates)</label>
+                            <input type="tel" id="cust-phone" required placeholder="10-digit mobile number">
+                        </div>
+                        <div class="form-group">
+                            <label for="cust-address">Delivery Address *</label>
+                            <textarea id="cust-address" required placeholder="House number, Street, City, Pincode" rows="2"></textarea>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+
+            <!-- Drawer Footer Summary & Dynamic Actions -->
+            <div class="drawer-footer">
+                <div class="summary-row">
+                    <span>Subtotal:</span>
+                    <strong class="total-price-display">₹<span id="cart-total-val">0</span></strong>
+                </div>
+                <div class="shipping-info-row">
+                    <span class="shipping-badge">✓ Free Delivery</span>
+                    <span class="fssai-tag">FSSAI Certified Batch</span>
+                </div>
+                
+                <div class="cart-action-buttons">
+                    <button class="btn btn-primary w-full" id="checkout-main-btn" disabled>Proceed to Checkout</button>
+                    <button class="btn btn-success w-full hidden" id="submit-order-btn">Proceed to Payment</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- ORDER SUCCESS MODAL -->
+        <div class="success-modal-backdrop" id="success-overlay">
+            <div class="success-modal-card">
+                <div class="success-icon">✓</div>
+                <h2>Order Placed Successfully!</h2>
+                <p class="success-greeting">Thank you for supporting traditional Indian farmers.</p>
+                <div class="order-summary-box">
+                    <p><strong>Order ID:</strong> <span id="success-order-id">MCO-7382-A</span></p>
+                    <p><strong>Razorpay Payment ID:</strong> <span id="success-pay-id" style="font-family:monospace;color:#4caf50;font-size:0.85em;">—</span></p>
+                    <p><strong>Recipient:</strong> <span id="success-name">N/A</span></p>
+                    <p><strong>Deliver To:</strong> <span id="success-address">N/A</span></p>
+                    <p><strong>Items:</strong> <span id="success-items">N/A</span></p>
+                    <p class="success-total"><strong>Grand Total:</strong> ₹<span id="success-total-val">0</span></p>
+                </div>
+                <p class="success-note">Your payment has been verified by Razorpay. We are packing your jar directly at the farm batch. A delivery coordinator will contact you shortly.</p>
+                <button class="btn btn-primary" id="success-close-btn">Return to Storefront</button>
+            </div>
+        </div>
+
+        <!-- Razorpay handles payment via its hosted popup. No custom modal needed. -->
+
+    </div>
+
+    <!-- Application Script -->
+    <script src="app.js"></script>
+</body>
+</html>
