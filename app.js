@@ -315,7 +315,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 { name: 'Moisture Content', observed: '0.12%', standard: '< 0.5% (A-Grade)' },
                 { name: 'Acid Value of Fat', observed: '0.25', standard: '< 0.6 Max' },
                 { name: 'Reichert-Meissl (RM) Value', observed: '28.6', standard: '> 28.0 Min' },
-                { name: 'Baudouin Test (Sesame Oil)', observed: 'Negative (Pure Ghee)', standard: 'Negative' }
+                { name: 'Adulteration (Baudouin/Sesame Test)', observed: 'Negative (Pure Ghee)', standard: 'Negative' },
+                { name: 'Fat Blend (Cow & Buffalo Milk)', observed: 'Pure Mixed Fat', standard: 'Standard Village Blend' }
             ]
         },
         'B-MUST42': {
@@ -324,7 +325,7 @@ document.addEventListener('DOMContentLoaded', () => {
             parameters: [
                 { name: 'Natural Oil recovery yield', observed: '42.3% (Cold-Pressed)', standard: '35% - 40% Average' },
                 { name: 'Acid Value of Oil', observed: '0.95', standard: '< 1.5 Max' },
-                { name: 'Iodine Value', observed: '102.5', standard: '96.0 - 112.0' },
+                { name: 'Adulteration (Palm Oil / Blending)', observed: '0.0% (Zero Blending)', standard: '0.0% (FSSAI Prohibited)' },
                 { name: 'Argemone Oil Purity Check', observed: 'Negative (Pure)', standard: 'Negative' }
             ]
         },
@@ -334,7 +335,7 @@ document.addEventListener('DOMContentLoaded', () => {
             parameters: [
                 { name: 'Natural Oil recovery yield', observed: '41.8% (Yellow Ghani)', standard: '34% - 38% Average' },
                 { name: 'Acid Value of Oil', observed: '0.88', standard: '< 1.5 Max' },
-                { name: 'Moisture Content', observed: '0.10%', standard: '< 0.2% Max' },
+                { name: 'Adulteration (Palm Oil / Blending)', observed: '0.0% (Zero Blending)', standard: '0.0% (FSSAI Prohibited)' },
                 { name: 'Argemone Oil Purity Check', observed: 'Negative (Pure)', standard: 'Negative' }
             ]
         }
